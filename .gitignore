@@ -50,3 +50,6 @@ yarn.lock
 .env.*
 !.env.example
 secrets/
+
+# Local reviews and scratch output
+.local/
